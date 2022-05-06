@@ -1,4 +1,4 @@
-Keywords are used to insert library-specific code sections into CMake or C++ templates. In both templates the keywords have the form of a comment in the particular language.
+Keywords are used to insert library-specific code sections into CMake or C++ templates. In both templates the keywords have the form of a comment in the particular language. Keywords marked with `*` are received in the payload from the user and even if a library defines substitution for these keywords it will not be used.
 
 CMake: `#[[keyword]]`
 
@@ -6,11 +6,11 @@ C++: `/*keyword*/`
 
 ## List of CMake keywords
 
-`name` - name of the generated project, provided by the user
+`*name` - name of the generated project
 
-`version` - version of the generated project, provided by the user
+`*version` - version of the generated project
 
-`description` - description of the generated project, provided by the user
+`*description` - description of the generated project
 
 `submodules` - if any libraries are included in the project, this will be replaced by code that retrieves included libraries
 
@@ -24,9 +24,9 @@ C++: `/*keyword*/`
 
 `setup` - code that is necessary to prepare included libraries for compilation
 
-`resPath` - directory in which the resources of the project will be located
+`*resPath` - directory in which the resources of the project will be located
 
-`srcPath` - directory in which the source code of the project will be located
+`*srcPath` - directory in which the source code of the project will be located
 
 `exec` - adds an executable target ([read more](https://cmake.org/cmake/help/latest/command/add_executable.html))
 
@@ -35,6 +35,10 @@ C++: `/*keyword*/`
 `linkLibs` - links included libraries ([read more](https://cmake.org/cmake/help/latest/command/target_link_libraries.html))
 
 ## List of C++ keywords
+
+`*name` - name of the generated project
+
+`*srcPath` - directory in which the source code of the project will be located
 
 `include` - includes file in the `main.cpp`
 
