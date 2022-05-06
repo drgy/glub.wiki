@@ -1,4 +1,4 @@
-Contributing to glub will help to keep the libraries up-to-date and expand the list of available libraries.
+Contributing to glub will help to keep the libraries up-to-date and expand the list of available libraries. [Project generation](https://github.com/drgy/glub/wiki/Project-generation) explains how the generated files are constructed, [Keywords](https://github.com/drgy/glub/wiki/Keywords) contains list of all the available keywords for substitution and finally [Library integration](https://github.com/drgy/glub/wiki/Library-integration) walks through the process of integrating a library into glub.
 
 # Running glub locally
 
