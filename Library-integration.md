@@ -1,6 +1,6 @@
 Here is an example of how are the libraries integrated into glub. For the demonstration library `glfw` will be used.
 
-1. Create folder with a library name (glfw) in `(data/)[https://github.com/drgy/glub/tree/main/data]`
+1. Create folder with a library name (glfw) in [data/](https://github.com/drgy/glub/tree/main/data)
 2. Create file `meta.json` in the folder `data/glfw/`
 3. Fill in following data in the `meta.json`:
 
